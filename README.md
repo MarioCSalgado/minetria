@@ -1,6 +1,6 @@
 # MINETRIA · Que cada viaje cuente
 
-Startup en desarrollo en el programa **Despega 2026** de GearBox UdeC (Universidad de Concepción). Lidero el equipo y estoy a cargo del área de datos e IA.
+Startup en desarrollo en el programa **Despega 2026** de GearBox UdeC (Universidad de Concepción). Soy parte del equipo fundador y estoy a cargo del área de datos e IA.
 
 > Este repositorio muestra el avance del proyecto. El código es privado.
 
