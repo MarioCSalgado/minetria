@@ -1,6 +1,6 @@
 # MINETRIA · Que cada viaje cuente
 
-Startup en desarrollo en el programa **Despega 2026** de GearBox UdeC (Universidad de Concepción). Soy parte del equipo fundador y estoy a cargo del área de datos e IA.
+Proyecto que nació en los cursos de **Despega 2026** de GearBox UdeC (Universidad de Concepción) y que queremos convertir en startup. En el equipo me encargo de los datos y la IA.
 
 > Este repositorio muestra el avance del proyecto. El código es privado.
 
@@ -48,4 +48,6 @@ Medir → Estimar → Comparar → Decidir, y las alternativas para registrar el
 - [x] Problema dimensionado con un estudio de caso de 16 camiones
 - [x] Prototipo web funcional para reuniones con expertos
 - [x] Primera versión del modelo con datos sintéticos
+- [x] Pitch del proyecto
+- [ ] Definición del modelo mecánico
 - [ ] Validación con datos reales de una faena
